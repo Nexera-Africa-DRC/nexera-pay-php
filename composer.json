@@ -1,0 +1,20 @@
+{
+  "name": "nexera/pay",
+  "description": "Nexera Pay — API paiement RDC (Mobile Money + Carte). SDK PHP officiel.",
+  "keywords": ["nexera", "payment", "mobile-money", "mpesa", "airtel", "orange", "rdc", "congo", "fintech-africa"],
+  "type": "library",
+  "license": "MIT",
+  "authors": [{"name": "Nexera Africa", "email": "dev@nexera.africa"}],
+  "homepage": "https://pay.nexera.africa",
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {"Nexera\\Pay\\": "src/"}
+  },
+  "config": {
+    "sort-packages": true
+  }
+}
