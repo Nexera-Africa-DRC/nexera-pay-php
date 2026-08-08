@@ -1,5 +1,10 @@
 # Nexera Pay — SDK PHP
 
+[![Packagist version](https://img.shields.io/packagist/v/nexera/pay?style=flat-square&color=a78bfa&logo=packagist&logoColor=white)](https://packagist.org/packages/nexera/pay)
+[![Packagist downloads](https://img.shields.io/packagist/dm/nexera/pay?style=flat-square&color=67e8f9)](https://packagist.org/packages/nexera/pay)
+[![PHP version](https://img.shields.io/packagist/php-v/nexera/pay?style=flat-square)](https://packagist.org/packages/nexera/pay)
+[![license](https://img.shields.io/packagist/l/nexera/pay?style=flat-square)](./LICENSE)
+
 SDK PHP officiel pour **Nexera Pay** — API paiement Payment Facilitator RDC (Mobile Money + Carte, wrapper Moko/PayDRC/Cybersource).
 
 Compatible **PHP 7.4+**, **Laravel** (any version), **WordPress** (plugins e-commerce).
