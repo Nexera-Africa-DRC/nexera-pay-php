@@ -5,7 +5,7 @@
 [![PHP version](https://img.shields.io/packagist/php-v/nexera/pay?style=flat-square)](https://packagist.org/packages/nexera/pay)
 [![license](https://img.shields.io/packagist/l/nexera/pay?style=flat-square)](./LICENSE)
 
-SDK PHP officiel pour **Nexera Pay** — API paiement Payment Facilitator RDC (Mobile Money + Carte, wrapper Moko/PayDRC/Cybersource).
+SDK PHP officiel pour **Nexera Pay** — API d'encaissement RDC : Mobile Money (M-Pesa, Airtel Money, Orange Money, Africell) + Carte bancaire (Visa/Mastercard 3-D Secure, PCI DSS SAQ-A). Une seule intégration REST, tous les rails locaux.
 
 Compatible **PHP 7.4+**, **Laravel** (any version), **WordPress** (plugins e-commerce).
 
